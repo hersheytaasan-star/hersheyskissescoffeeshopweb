@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hershey's Kisses Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <h1>
+        <img src="styles/LOGO.png" alt="HersheyScape Logo" class="logo">
+        Hershey's Kisses Coffee Shop
+      </h1>
+      <nav>
+        <a href="index.html" class="btn-nav">HOME </a>
+        <a href="menu.html" class="btn-nav">MENU </a>
+        <a href="ordernow.html" class="btn-nav">ORDER NOW </a>
+      </nav>
+    </div>
+  </header>
+  <div class="container-form">
+    <h1>Order Now</h1>
+
+    <form onsubmit="showAlert(event)">
+
+      <label>Full Name</label>
+      <input type="text" placeholder="Juan Dela Cruz" required>
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="09xx-xxx-xxxx" required>
+
+      <label>Address</label>
+      <input type="text" placeholder="Street, Barangay, City">
+
+      <label>Select Your Order</label>
+
+      <div class="menu-checkbox">
+        <h2>CAKES</h2>
+          <label><input type="checkbox" value="Chocolate Kiss Cake"> Chocolate Kiss Cake</label>
+          <label><input type="checkbox" value="Red Velvet Kiss"> Red Velvet Kiss</label>
+          <label><input type="checkbox" value="Kiss Cheesecake"> Kiss Cheesecake</label>
+          <label><input type="checkbox" value="Mocha Delight Cake"> Mocha Delight Cake</label>
+          <label><input type="checkbox" value="Strawberry Kiss Cake"> Strawberry Kiss Cake</label>
+      </div>
+
+      <div class="menu-checkbox">
+        <h2>HOT COFFEE</h2>
+          <label><input type="checkbox" value="Mocha Kiss Latte"> Mocha Kiss Latte</label>
+          <label><input type="checkbox" value="Cappuccino Kiss"> Cappuccino Kiss</label>
+          <label><input type="checkbox" value="Americano Bliss"> Americano Bliss</label>
+          <label><input type="checkbox" value="Espresso Shot"> Espresso Shot</label>
+          <label><input type="checkbox" value="Caramel Macchiato"> Caramel Macchiato</label>
+      </div>
+
+      <div class="menu-checkbox">
+        <h2>ICED COFFEE</h2>
+          <label><input type="checkbox" value="Iced Caramel Kiss"> Iced Caramel Kiss</label>
+          <label><input type="checkbox" value="Iced Mocha"> Iced Mocha</label>
+          <label><input type="checkbox" value="Iced Vanilla Latte"> Iced Vanilla Latte</label>
+          <label><input type="checkbox" value="Iced Hazelnut Coffee"> Iced Hazelnut Coffee</label>
+          <label><input type="checkbox" value="Iced Americano"> Iced Americano</label>
+      </div>
+
+      <div class="menu-checkbox">
+        <h2>FRAPPE</h2>
+        <label><input type="checkbox" value="Mocha Frappe"> Mocha Frappe</label>
+        <label><input type="checkbox" value="Caramel Frappe"> Caramel Frappe</label>
+        <label><input type="checkbox" value="Java Chip Frappe"> Java Chip Frappe</label>
+        <label><input type="checkbox" value="Strawberry Frappe"> Strawberry Frappe</label>
+        <label><input type="checkbox" value="Matcha Frappe"> Matcha Frappe</label>
+      </div>
+
+      <label>Size</label>
+      <select required>
+        <option>Regular</option>
+        <option>Large</option>
+      </select>
+
+      <label>Quantity</label>
+      <input type="number" min="1" value="1">
+
+      <label>Special Instructions</label>
+      <textarea rows="3" placeholder="Example: Less sugar, extra ice..."></textarea>
+
+      <button class="btn btn-submit" type="submit">Submit Order</button>
+      <button class="btn btn-reset" type="reset">Reset</button>
+
+    </form>
+  </div>
+
+  <script>
+    function showAlert(event) {
+      event.preventDefault();
+      alert("✅ Your order has been processed! Thank you!");
+    }
+  </script>
+  <footer>
+    <p>© 2025 Hershey's Kisses Coffee Shop | Made with heart & coffee</p>
+  </footer>
+
+</body>
+</html>
